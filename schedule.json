@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T02:17-06:00",
+ "generated_at": "2026-12-15T22:56-06:00",
  "week_start": "2026-12-15",
  "week_end": "2026-12-21",
  "timezone": "America/Chicago",
@@ -219,69 +219,6 @@
    "discipline": "yoga",
    "classes": [
     {
-     "date": "2026-12-15",
-     "time": "06:00",
-     "name": "Mysore Style Ashtanga: Self-Practice & Individual Guidance",
-     "instructor": "Dagan Stafford",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "08:30",
-     "name": "Hot Vinyasa II",
-     "instructor": "Lisa Breitenwischer",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "09:00",
-     "name": "Restorative Yoga Practice",
-     "instructor": "Fallon Brown",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "12:00",
-     "name": "Creative Vinyasa Rasa Flow",
-     "instructor": "Rebecca Sathre",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "12:00",
-     "name": "Hot  Energizing Full Body Flow",
-     "instructor": "Chassidy Fitkin",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "16:00",
-     "name": "Grounded Flow",
-     "instructor": "Sara Dean",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "17:30",
-     "name": "Come as You Are Yoga",
-     "instructor": "Rachel Earl",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "17:30",
-     "name": "HOT Flow YOGA",
-     "instructor": "Marc Reagan",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "19:15",
-     "name": "Rockasana: Yoga Flow",
-     "instructor": "Marc Reagan",
-     "discipline": "yoga"
-    },
-    {
      "date": "2026-12-16",
      "time": "08:30",
      "name": "Simply Sculpt",
@@ -327,7 +264,7 @@
      "date": "2026-12-16",
      "time": "18:00",
      "name": "HOT Vinyasa Flow Yoga",
-     "instructor": "Ella Brandt",
+     "instructor": "Julie Graham",
      "discipline": "yoga"
     },
     {
@@ -499,6 +436,13 @@
      "discipline": "yoga"
     },
     {
+     "date": "2026-12-20",
+     "time": "18:30",
+     "name": "Winter Solstice Yin Yoga: Honor the Stillness",
+     "instructor": "Dagan Stafford",
+     "discipline": "yoga"
+    },
+    {
      "date": "2026-12-21",
      "time": "08:35",
      "name": "Hot Strengthening Vinyasa Flow +Soul",
@@ -551,20 +495,6 @@
    "booking_url": "https://clients.mindbodyonline.com/classic/ws?studioid=43474",
    "discipline": "yoga",
    "classes": [
-    {
-     "date": "2026-12-15",
-     "time": "10:30",
-     "name": "Intermediate Beginner Yoga Flow",
-     "instructor": "Shannon Campbell",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "17:45",
-     "name": "Radiate & Reflect",
-     "instructor": "Elizabeth Hood",
-     "discipline": "yoga"
-    },
     {
      "date": "2026-12-16",
      "time": "10:00",
@@ -625,20 +555,6 @@
    "booking_url": "https://clients.mindbodyonline.com/classic/ws?studioid=43474",
    "discipline": "yoga",
    "classes": [
-    {
-     "date": "2026-12-15",
-     "time": "09:30",
-     "name": "Light & Blissful Yoga Flow",
-     "instructor": "Natalie Pinter",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "12:00",
-     "name": "HOT YOGA FLOW",
-     "instructor": "Alexandra Amaya",
-     "discipline": "yoga"
-    },
     {
      "date": "2026-12-16",
      "time": "06:00",
@@ -925,62 +841,6 @@
    "booking_url": "https://www.gadsdenstudio.com/class-schedule",
    "discipline": "pilates",
    "classes": [
-    {
-     "date": "2026-12-15",
-     "time": "06:00",
-     "name": "Equipment Class",
-     "instructor": "Anna Stevens",
-     "discipline": "pilates"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "07:15",
-     "name": "Equipment Class",
-     "instructor": "Arielle Langhorne",
-     "discipline": "pilates"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "07:15",
-     "name": "Power Sculpt",
-     "instructor": "Arianna Calzadilla",
-     "discipline": "pilates"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "08:30",
-     "name": "Equipment Class",
-     "instructor": "Sussanna",
-     "discipline": "pilates"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "09:40",
-     "name": "Equipment Class",
-     "instructor": "Sussanna",
-     "discipline": "pilates"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "10:50",
-     "name": "Pilates for Longevity (for seniors 65+)",
-     "instructor": "Arielle Langhorne",
-     "discipline": "pilates"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "17:30",
-     "name": "Power Sculpt",
-     "instructor": "Marina Cox",
-     "discipline": "pilates"
-    },
-    {
-     "date": "2026-12-15",
-     "time": "17:30",
-     "name": "Equipment Class",
-     "instructor": "Arielle Langhorne",
-     "discipline": "pilates"
-    },
     {
      "date": "2026-12-16",
      "time": "06:00",
