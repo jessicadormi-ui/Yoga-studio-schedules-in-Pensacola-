@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-28T15:24-06:00",
- "week_start": "2026-12-28",
- "week_end": "2027-01-03",
+ "generated_at": "2026-12-29T12:31-06:00",
+ "week_start": "2026-12-29",
+ "week_end": "2027-01-04",
  "timezone": "America/Chicago",
  "studios": [
   {
@@ -12,7 +12,7 @@
    "booking_url": "https://momence.com/u/lovelock-healing-arts-WO7t6K",
    "discipline": "yoga",
    "classes": [],
-   "error": "400 Client Error: Bad Request for url: https://readonly-api.momence.com/host-plugins/host/14136/host-schedule/sessions?startDate=2026-12-28&endDate=2027-01-04&pageSize=500"
+   "error": "400 Client Error: Bad Request for url: https://readonly-api.momence.com/host-plugins/host/14136/host-schedule/sessions?startDate=2026-12-29&endDate=2027-01-05&pageSize=500"
   },
   {
    "name": "Golden Hour Yoga & Tea House",
@@ -22,7 +22,7 @@
    "booking_url": "https://momence.com/u/golden-hour-yoga-and-tea-house-qDBgJS",
    "discipline": "yoga",
    "classes": [],
-   "error": "400 Client Error: Bad Request for url: https://readonly-api.momence.com/host-plugins/host/123215/host-schedule/sessions?startDate=2026-12-28&endDate=2027-01-04&pageSize=500"
+   "error": "400 Client Error: Bad Request for url: https://readonly-api.momence.com/host-plugins/host/123215/host-schedule/sessions?startDate=2026-12-29&endDate=2027-01-05&pageSize=500"
   },
   {
    "name": "Disko Lemonade Yoga",
@@ -32,34 +32,6 @@
    "booking_url": "https://app.fitdegree.com/t/dashboard/fitspot/74",
    "discipline": "yoga",
    "classes": [
-    {
-     "date": "2026-12-28",
-     "time": "06:30",
-     "name": "\u2600\ufe0fDisko Yoga Sculpt 45\ud83d\udd25",
-     "instructor": "Sam W",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-28",
-     "time": "09:00",
-     "name": "Disko Hot Pilates 45 \ud83d\udd25",
-     "instructor": "Sabrina M",
-     "discipline": "pilates"
-    },
-    {
-     "date": "2026-12-28",
-     "time": "16:30",
-     "name": "Flow Into Yin 60 \ud83d\udd25",
-     "instructor": "Sabrina M",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-28",
-     "time": "18:00",
-     "name": "Disko Flow 60 \ud83d\udd25",
-     "instructor": "Jason D",
-     "discipline": "yoga"
-    },
     {
      "date": "2026-12-29",
      "time": "06:30",
@@ -92,7 +64,7 @@
      "date": "2026-12-29",
      "time": "19:00",
      "name": "Warm Slow Flow into Yin",
-     "instructor": "Mo R",
+     "instructor": "Someone Awesome",
      "discipline": "yoga"
     },
     {
@@ -185,6 +157,34 @@
      "name": "Candlelight Warm Slow Flow Into Yin",
      "instructor": "Sabrina M",
      "discipline": "yoga"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "06:30",
+     "name": "\u2600\ufe0fDisko Yoga Sculpt 45\ud83d\udd25",
+     "instructor": "Sam W",
+     "discipline": "yoga"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "09:00",
+     "name": "Disko Hot Pilates 45 \ud83d\udd25",
+     "instructor": "Briana K",
+     "discipline": "pilates"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "16:30",
+     "name": "Flow Into Yin 60 \ud83d\udd25",
+     "instructor": "Ashlee L",
+     "discipline": "yoga"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "18:00",
+     "name": "Disko Flow 60 \ud83d\udd25",
+     "instructor": "Mo R",
+     "discipline": "yoga"
     }
    ],
    "error": null
@@ -197,34 +197,6 @@
    "booking_url": "https://clients.mindbodyonline.com/classic/ws?studioid=43474",
    "discipline": "yoga",
    "classes": [
-    {
-     "date": "2026-12-28",
-     "time": "08:35",
-     "name": "Hot Strengthening Vinyasa Flow +Soul",
-     "instructor": "Julie Graham",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-28",
-     "time": "12:00",
-     "name": "Hot Vinyasa Power Flow",
-     "instructor": "Josh O'Leary",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-28",
-     "time": "17:30",
-     "name": "Embodied Vinyasa Yoga Flow",
-     "instructor": "Alexandra Amaya",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-28",
-     "time": "17:30",
-     "name": "Dark Shakti Flow (warm)",
-     "instructor": "Sara Dean",
-     "discipline": "yoga"
-    },
     {
      "date": "2026-12-29",
      "time": "06:00",
@@ -462,6 +434,41 @@
      "name": "Hot Vinyasa Flow",
      "instructor": "Rebecca Sathre",
      "discipline": "yoga"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "08:35",
+     "name": "Hot Strengthening Vinyasa Flow +Soul",
+     "instructor": "Julie Graham",
+     "discipline": "yoga"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "09:00",
+     "name": "Power & Purpose",
+     "instructor": "Chassidy Fitkin",
+     "discipline": "yoga"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "12:00",
+     "name": "Hot Vinyasa Power Flow",
+     "instructor": "Josh O'Leary",
+     "discipline": "yoga"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "17:30",
+     "name": "Embodied Vinyasa Yoga Flow",
+     "instructor": "Alexandra Amaya",
+     "discipline": "yoga"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "17:30",
+     "name": "Dark Shakti Flow (warm)",
+     "instructor": "Sara Dean",
+     "discipline": "yoga"
     }
    ],
    "error": null
@@ -474,20 +481,6 @@
    "booking_url": "https://clients.mindbodyonline.com/classic/ws?studioid=43474",
    "discipline": "yoga",
    "classes": [
-    {
-     "date": "2026-12-28",
-     "time": "10:30",
-     "name": "Gentle Reawakening Yoga",
-     "instructor": "Tiffany Miller",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-28",
-     "time": "16:30",
-     "name": "Sweet Slow Flow Yoga",
-     "instructor": "Jackie Morrow",
-     "discipline": "yoga"
-    },
     {
      "date": "2026-12-29",
      "time": "10:30",
@@ -529,6 +522,20 @@
      "name": "Candlelight Restorative Yoga",
      "instructor": "Tiffany Miller",
      "discipline": "yoga"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "10:30",
+     "name": "Gentle Reawakening Yoga",
+     "instructor": "Tiffany Miller",
+     "discipline": "yoga"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "16:30",
+     "name": "Sweet Slow Flow Yoga",
+     "instructor": "Jackie Morrow",
+     "discipline": "yoga"
     }
    ],
    "error": null
@@ -542,38 +549,10 @@
    "discipline": "yoga",
    "classes": [
     {
-     "date": "2026-12-28",
-     "time": "09:00",
-     "name": "Ashtanga  Insipired Vinyasa",
-     "instructor": "Vananh Vu",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-28",
-     "time": "10:45",
-     "name": "Warm  Slow Flow  Therapeutic",
-     "instructor": "Rebecca Sathre",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-28",
-     "time": "12:00",
-     "name": "HOT Sweet & Sweaty Radiant Yoga",
-     "instructor": "Rebecca Sathre",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-28",
-     "time": "17:30",
-     "name": "HOT Sweet & Sweaty Radiant Yoga",
-     "instructor": "Rebecca Sathre",
-     "discipline": "yoga"
-    },
-    {
      "date": "2026-12-29",
      "time": "09:30",
      "name": "Light & Blissful Yoga Flow",
-     "instructor": "Natalie Pinter",
+     "instructor": "Dagan Stafford",
      "discipline": "yoga"
     },
     {
@@ -659,6 +638,41 @@
      "name": "HOT Yoga Flow",
      "instructor": "Rebecca Sathre",
      "discipline": "yoga"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "06:00",
+     "name": "Mysore Style Ashtanga: Self-Practice & Individual Guidance",
+     "instructor": "Dagan Stafford",
+     "discipline": "yoga"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "09:00",
+     "name": "Ashtanga  Insipired Vinyasa",
+     "instructor": "Dagan Stafford",
+     "discipline": "yoga"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "10:45",
+     "name": "Warm  Slow Flow  Therapeutic",
+     "instructor": "Rebecca Sathre",
+     "discipline": "yoga"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "12:00",
+     "name": "HOT Sweet & Sweaty Radiant Yoga",
+     "instructor": "Rebecca Sathre",
+     "discipline": "yoga"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "17:30",
+     "name": "HOT Sweet & Sweaty Radiant Yoga",
+     "instructor": "Rebecca Sathre",
+     "discipline": "yoga"
     }
    ],
    "error": null
@@ -680,114 +694,8 @@
    "color": "#4E8F6B",
    "booking_url": "https://floridapoweryogapensacola.sites.zenplanner.com/calendar.cfm",
    "discipline": "yoga",
-   "classes": [
-    {
-     "date": "2026-12-28",
-     "time": "06:15",
-     "name": "Slow Power",
-     "instructor": "Todd Timmons",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-28",
-     "time": "10:00",
-     "name": "Stretch",
-     "instructor": "Todd Timmons",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-28",
-     "time": "17:30",
-     "name": "Core Power",
-     "instructor": "Todd Timmons",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-29",
-     "time": "06:15",
-     "name": "Core Power",
-     "instructor": "Todd Timmons",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-29",
-     "time": "10:00",
-     "name": "Stretch",
-     "instructor": "Todd Timmons",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-29",
-     "time": "17:30",
-     "name": "Warm Gentle Flow",
-     "instructor": "Sarah Epler",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-30",
-     "time": "06:15",
-     "name": "Slow Power",
-     "instructor": "Todd Timmons",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-30",
-     "time": "10:00",
-     "name": "Stretch",
-     "instructor": "Todd Timmons",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-30",
-     "time": "17:30",
-     "name": "Core Power",
-     "instructor": "Todd Timmons",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-31",
-     "time": "06:15",
-     "name": "Core Power",
-     "instructor": "Todd Timmons",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-31",
-     "time": "10:00",
-     "name": "Stretch",
-     "instructor": "Todd Timmons",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-31",
-     "time": "17:30",
-     "name": "Slow Power",
-     "instructor": "Todd Timmons",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2026-12-31",
-     "time": "18:30",
-     "name": "Beginner's Flow",
-     "instructor": "Todd Timmons",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2027-01-01",
-     "time": "06:15",
-     "name": "Slow Power",
-     "instructor": "Todd Timmons",
-     "discipline": "yoga"
-    },
-    {
-     "date": "2027-01-02",
-     "time": "09:00",
-     "name": "Slow Core Power",
-     "instructor": "Andy Feltovich",
-     "discipline": "yoga"
-    }
-   ],
-   "error": null
+   "classes": [],
+   "error": "403 Client Error: Forbidden for url: https://floridapoweryogapensacola.sites.zenplanner.com/calendar.cfm?DATE=2026-12-29&VIEW=LIST"
   },
   {
    "name": "Wild Lemon \u2014 Scott St",
@@ -797,7 +705,7 @@
    "booking_url": "https://momence.com/u/wild-lemon-qXgxVr",
    "discipline": "pilates",
    "classes": [],
-   "error": "400 Client Error: Bad Request for url: https://readonly-api.momence.com/host-plugins/host/42021/host-schedule/sessions?startDate=2026-12-28&endDate=2027-01-04&pageSize=500"
+   "error": "400 Client Error: Bad Request for url: https://readonly-api.momence.com/host-plugins/host/42021/host-schedule/sessions?startDate=2026-12-29&endDate=2027-01-05&pageSize=500"
   },
   {
    "name": "Wild Lemon \u2014 12th Ave",
@@ -807,7 +715,7 @@
    "booking_url": "https://momence.com/u/wild-lemon-qXgxVr",
    "discipline": "pilates",
    "classes": [],
-   "error": "400 Client Error: Bad Request for url: https://readonly-api.momence.com/host-plugins/host/42021/host-schedule/sessions?startDate=2026-12-28&endDate=2027-01-04&pageSize=500"
+   "error": "400 Client Error: Bad Request for url: https://readonly-api.momence.com/host-plugins/host/42021/host-schedule/sessions?startDate=2026-12-29&endDate=2027-01-05&pageSize=500"
   },
   {
    "name": "Wild Lemon \u2014 Gulf Breeze",
@@ -817,7 +725,7 @@
    "booking_url": "https://momence.com/u/wild-lemon-qXgxVr",
    "discipline": "pilates",
    "classes": [],
-   "error": "400 Client Error: Bad Request for url: https://readonly-api.momence.com/host-plugins/host/42021/host-schedule/sessions?startDate=2026-12-28&endDate=2027-01-04&pageSize=500"
+   "error": "400 Client Error: Bad Request for url: https://readonly-api.momence.com/host-plugins/host/42021/host-schedule/sessions?startDate=2026-12-29&endDate=2027-01-05&pageSize=500"
   },
   {
    "name": "The Gadsden Studio",
@@ -827,62 +735,6 @@
    "booking_url": "https://www.gadsdenstudio.com/class-schedule",
    "discipline": "pilates",
    "classes": [
-    {
-     "date": "2026-12-28",
-     "time": "16:15",
-     "name": "Jumpboard Reformer",
-     "instructor": "Jessica",
-     "discipline": "pilates"
-    },
-    {
-     "date": "2026-12-28",
-     "time": "17:30",
-     "name": "Equipment Class",
-     "instructor": "Jessica",
-     "discipline": "pilates"
-    },
-    {
-     "date": "2026-12-29",
-     "time": "06:00",
-     "name": "Equipment Class",
-     "instructor": "Anna Stevens",
-     "discipline": "pilates"
-    },
-    {
-     "date": "2026-12-29",
-     "time": "07:15",
-     "name": "Equipment Class",
-     "instructor": "Jeannie",
-     "discipline": "pilates"
-    },
-    {
-     "date": "2026-12-29",
-     "time": "07:15",
-     "name": "Power Sculpt",
-     "instructor": "Nicole Henshaw",
-     "discipline": "pilates"
-    },
-    {
-     "date": "2026-12-29",
-     "time": "08:30",
-     "name": "Equipment Class",
-     "instructor": "Sussanna",
-     "discipline": "pilates"
-    },
-    {
-     "date": "2026-12-29",
-     "time": "09:40",
-     "name": "Equipment Class",
-     "instructor": "Sussanna",
-     "discipline": "pilates"
-    },
-    {
-     "date": "2026-12-29",
-     "time": "10:50",
-     "name": "Pilates for Longevity (for seniors 65+)",
-     "instructor": "Loryn Smith",
-     "discipline": "pilates"
-    },
     {
      "date": "2026-12-29",
      "time": "17:30",
@@ -1077,6 +929,62 @@
      "time": "10:00",
      "name": "Equipment Class",
      "instructor": "Alexa Frieberg",
+     "discipline": "pilates"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "06:00",
+     "name": "Equipment Class",
+     "instructor": "Jocelyn",
+     "discipline": "pilates"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "07:15",
+     "name": "Power Sculpt",
+     "instructor": "Arianna Calzadilla",
+     "discipline": "pilates"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "08:50",
+     "name": "Equipment Class",
+     "instructor": "Loryn Smith",
+     "discipline": "pilates"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "10:00",
+     "name": "Equipment Class",
+     "instructor": "Loryn Smith",
+     "discipline": "pilates"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "11:00",
+     "name": "The Gadsden Stroll",
+     "instructor": "Loryn Smith",
+     "discipline": "pilates"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "11:10",
+     "name": "Pilates for Longevity (for seniors 65+)",
+     "instructor": "Jeannie",
+     "discipline": "pilates"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "16:15",
+     "name": "Jumpboard Reformer",
+     "instructor": "Jessica",
+     "discipline": "pilates"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "17:30",
+     "name": "Equipment Class",
+     "instructor": "Jessica",
      "discipline": "pilates"
     }
    ],
